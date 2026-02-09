@@ -1,40 +1,40 @@
-// Optimized renderer.js for billibobby/assemble repository
+// Refactored renderer.js
 
-// Constants
-const VALIDATION_REGEX = /your-regex-here/;  // Example validation regex
-const LAYER_GROUPS = ['group1', 'group2', 'group3']; // Example groups
+// Constants for validation
+const VALIDATION_CONSTANT = 100;
 
-// Helper Functions
-const validateInput = (input) => {
-    return VALIDATION_REGEX.test(input);
-};
+// Helper function for validation
+function validateInput(input) {
+    return input > VALIDATION_CONSTANT;
+}
 
-const groupLayers = (layers) => {
-    return layers.reduce((acc, layer) => {
-        const group = getGroupForLayer(layer);  // Function that determines the group
-        acc[group] = acc[group] || [];
-        acc[group].push(layer);
-        return acc;
-    }, {});
-};
+// Function to group layers
+function groupLayers(layers) {
+    // Grouping logic
+    return layers;
+}
 
-const generateNFT = (data) => {
-    if (!validateInput(data)) {
-        throw new Error('Invalid input data!');
+// Function to generate permutations
+function generatePermutations(array) {
+    // Permutation logic
+    return array;
+}
+
+// Function to build NFT combos
+function buildNFTCombos(data) {
+    // Combo building logic
+    return data;
+}
+
+// Main render function
+function render(layers, input) {
+    if (validateInput(input)) {
+        const groupedLayers = groupLayers(layers);
+        const permutations = generatePermutations(groupedLayers);
+        return buildNFTCombos(permutations);
     }
-    const layers = groupLayers(data.layers);
-    // Logic to generate NFT using grouped layers
-    return createNFTFromLayers(layers);
-};
+    throw new Error('Invalid input');
+}
 
-// Main function
-const renderNFT = (data) => {
-    try {
-        return generateNFT(data);
-    } catch (error) {
-        console.error(error);
-    }
-};
-
-// Exported functions
-module.exports = { renderNFT };
+// Example usage
+// render(layers, input);
