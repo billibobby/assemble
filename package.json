@@ -1,0 +1,19 @@
+{
+  "name": "svg-nft-assembler",
+  "version": "1.0.0",
+  "description": "Desktop app for assembling SVG images for NFTs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "keywords": ["electron", "svg", "nft", "assembler"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^28.0.0"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}

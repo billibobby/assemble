@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>SVG NFT Assembler</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🎨 SVG NFT Assembler</h1>
+      <div class="header-actions">
+        <button id="loadBtn" class="btn btn-primary">Load SVG Layers</button>
+        <button id="debugBtn" class="btn btn-secondary">Debug Colors</button>
+        <button id="saveBtn" class="btn btn-secondary">Save Current</button>
+        <button id="testBtn" class="btn btn-secondary">Test 10 NFTs</button>
+        <button id="customTestBtn" class="btn btn-secondary">Custom Test</button>
+        <button id="generateAllBtn" class="btn btn-success">Generate All 5,040</button>
+        <button id="exportBtn" class="btn btn-secondary">Export Current</button>
+      </div>
+    </header>
+
+    <div class="main-container">
+      <!-- Left Panel: Layer Library -->
+      <aside class="layer-library">
+        <h2>Layer Library</h2>
+        <div class="category-tabs">
+          <button class="tab-btn active" data-category="all">All</button>
+          <button class="tab-btn" data-category="main">Main</button>
+          <button class="tab-btn" data-category="page1">Page 1</button>
+          <button class="tab-btn" data-category="page2">Page 2</button>
+          <button class="tab-btn" data-category="page3">Page 3</button>
+          <button class="tab-btn" data-category="page4">Page 4</button>
+          <button class="tab-btn" data-category="page5">Page 5</button>
+          <button class="tab-btn" data-category="page6">Page 6</button>
+        </div>
+        <div id="layerList" class="layer-list"></div>
+      </aside>
+
+      <!-- Center: Canvas -->
+      <main class="canvas-area">
+        <div class="canvas-header">
+          <h2>Canvas</h2>
+          <div class="canvas-controls">
+            <label>ViewBox (auto-detected): 
+              <input type="text" id="viewBox" value="0 0 1000 1000" placeholder="x y width height">
+            </label>
+            <button id="clearCanvas" class="btn btn-small">Clear</button>
+          </div>
+        </div>
+        <div id="canvas" class="canvas"></div>
+      </main>
+
+      <!-- Right Panel: Active Layers -->
+      <aside class="active-layers">
+        <h2>Active Layers</h2>
+        <div id="activeLayers" class="active-layer-list"></div>
+        
+        <div class="attributes-section">
+          <h3>Attributes</h3>
+          <div id="attributesList"></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
